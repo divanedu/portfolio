@@ -4,3 +4,17 @@ dist/
 *.log
 .env.local
 .manus-logs/
+.webdev/
+client/
+server/
+shared/
+patches/
+pnpm-lock.yaml
+package.json
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
+components.json
+.prettierignore
+.prettierrc
+ideas.md
